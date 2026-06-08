@@ -1,0 +1,273 @@
+body{
+line-height:1.2;
+overflow-x: hidden;
+}
+
+.navbar{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    
+}
+
+
+@media (max-width: 768px) {
+    .navbar  .comtainer-fluid{
+        display: flex !important;
+        
+    }
+}
+
+.navbar-brand{
+    margin-right: auto;
+
+}
+
+.navbar .nav-link{
+   margin: 15px;
+   background-size: 20px;
+   font-size: 20px;
+
+}
+
+
+.btn{
+    background-color: #4E7AAF;
+    color: #fff;
+    padding: 10px 20px;
+    margin:  7px;
+    border-radius: 0;
+    margin-left: 100px;
+}
+
+.carousel-item{
+    height: 80vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat:  no-repeat;
+    position: relative;
+}
+
+
+.slide-1{
+    background-image: url(image/slide1.jpg);
+}
+
+.slide-2{
+    background-image: url(image/slide2.jpg);
+}
+
+
+.carousel-indicators [button] {
+    background-color: #000 !important;
+}
+
+.about-title-box{
+    border-left: 2px solid #76ACDB;
+     padding-left: 30px !important;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+}
+
+
+
+.about-title-box h3{
+    color: #76ACDB;
+    text-align: left !important;
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+
+.about-title-box h1{
+    text-align: left !important;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+}
+
+@media (max-width: 768px){
+    .about-title-box{
+        border-left: 3px solid #76ACDB;
+        padding-left: 15px !important;
+    }
+}
+
+
+
+.slogan {
+   
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('image/slogan.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    min-height: 500px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.facilities-section {
+    background: linear-gradient(to bottom, #ffffff 20%, #00FFFF 50%, #00FFFF 80%, #ffffff 100%);
+    padding: 100px 0;
+    text-align: center;
+}
+
+.facilities-section p {
+    color: #5f5f60;
+    line-height: 1.8;     
+    max-width: 80%;      
+    margin: 0 auto;       
+    font-size: 15px;
+}
+
+.facilities-section h3 {
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.card-body{
+    background-color: #a3bec2;
+    padding: 70px 50px;
+    
+}
+
+
+.footer-section {
+    background: #08142b;
+    color: #fff;
+    padding: 50px 0 0;
+}
+
+.footer-box h5 {
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.footer-links a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #c9a46c;
+}
+
+.footer-links i {
+    margin-right: 10px;
+}
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-icons {
+    margin-top: 15px;
+}
+
+.social-icons a {
+    color: #fff;
+    margin-right: 15px;
+    font-size: 20px;
+}
+
+.social-icons a:hover {
+    color: #c9a46c;
+}
+
+.copyright {
+    background: #d3d3d3;
+    color: #000;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+#page-header{
+    height: 400px;
+    background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+     url('image/room2.jpg') center/cover no-repeat;
+    background-attachment: fixed;
+    border-bottom: 1px #eee solid;
+    padding-top: 100px;
+   color: #fff;
+}
+
+.btn-primary:hover{
+    background-color: #002244;
+    transform: translateY(-2px);
+}
+
+#gallery-header{
+    height: 400px;
+    background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+     url('image/img21.jpg') center/cover no-repeat;
+    background-attachment: fixed;
+    border-bottom: 1px #eee solid;
+    padding-top: 100px;
+   color: #fff;
+}
+
+
+
+
+img.zoom {
+    transition: transform 0.3s ease;
+    display: block; /* Siguron që transformimi të aplikohet saktë */
+}
+
+
+img.zoom:hover {
+    transform: scale(1.1); 
+    position: relative;
+    z-index: 10; 
+}
+
+.col-md-3, .col-md-4 {
+    overflow: hidden;
+}
+
+#about-header{
+    height: 400px;
+    background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+     url('image/img44.jpg') center/cover no-repeat;
+    background-attachment: fixed;
+    border-bottom: 1px #eee solid;
+    padding-top: 100px;
+   color: #fff;
+}
+
+#contact-header{
+    height: 400px;
+    background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+     url('image/slogan.jpg') center/cover no-repeat;
+    background-attachment: fixed;
+    border-bottom: 1px #eee solid;
+    padding-top: 100px;
+   color: #fff;
+}
+
+
+.touch iframe{
+    width: 100% !important;
+   height: 450px;
+   border-radius: 8px;
+}
